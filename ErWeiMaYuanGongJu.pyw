@@ -16,14 +16,19 @@ from __future__ import annotations
 
 import io
 import os
+import sys
 
 import tkinter as tk
 from tkinter import colorchooser, filedialog, messagebox, ttk
 
 from PIL import Image, ImageGrab, ImageTk
 
-import qr_core
-import qr_render
+# 保证从任意工作目录启动都能找到同目录下的 qrcodelib 包
+_APP_DIR = os.path.dirname(os.path.abspath(__file__))
+if _APP_DIR not in sys.path:
+    sys.path.insert(0, _APP_DIR)
+
+from qrcodelib import qr_core, qr_render  # noqa: E402
 
 try:  # 识别功能依赖 pyzbar（内部含 zbar 动态库）
     from pyzbar.pyzbar import decode as _zbar_decode

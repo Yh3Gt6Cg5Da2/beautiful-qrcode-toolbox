@@ -12,7 +12,7 @@ qr_parse —— 纯 Python 的二维码“矩阵 → 文本”解析器，用于
 
 from __future__ import annotations
 
-import qr_core
+from . import qr_core
 
 _ECL_LOOKUP = {1: "L", 0: "M", 3: "Q", 2: "H"}
 

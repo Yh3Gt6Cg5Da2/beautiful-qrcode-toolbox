@@ -12,8 +12,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import qr_core  # noqa: E402
-import qr_parse  # noqa: E402
+from qrcodelib import qr_core, qr_parse  # noqa: E402
 
 try:  # 解码器相关的检查是可选的
     from pyzbar.pyzbar import decode as zbar_decode
