@@ -1,0 +1,26 @@
+# 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 本工具生成的图片
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/*.png
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
